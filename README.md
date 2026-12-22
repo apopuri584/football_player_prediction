@@ -26,14 +26,11 @@ Open the notebook, set `VIDEO_PATH` to your clip (the default is `output_000.mp4
 
 Results are saved to the `output/` folder.
 
-| File | Contents |
+| File | output |
 |---|---|
 | `player_annotations.mp4` | Video with tracked players |
-| `tracks.csv` | Frame-by-frame tracking and velocity data |
-| `summary.csv` | Summary statistics for each player |
-| `player_*.png` | Speed profile and movement path for each player |
-| `all_players_speed_vs_position.png` | Speed versus position for all players |
-| `avg_speed_per_player.png` | Average speed comparison |
+| `velocity_summary.png` | Average Speed for Each pPlayer |
+
 
 ## Key settings
 
